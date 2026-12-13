@@ -51,7 +51,7 @@ export function Footer() {
                 <Image src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/image-R5CYFWPWxuseubrf6cBc3okuBd8io4.png" alt="" width={40} height={40} className="size-full object-cover" />
               </a>
               <a href="https://wa.me/919209254245" target="_blank" rel="noopener noreferrer" className="social-contact !size-10 overflow-hidden" aria-label="WhatsApp Omkar Electricals">
-                <Image src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/image-CtknoigqD8gRdrur781C9SDC9eedQx.png" alt="" width={40} height={40} className="size-full object-cover" />
+                <Image src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/image-CtknoigqD8gRdrur781C9SDC9eedQx.png" alt="" width={30} height={30} className="size-full object-cover" />
               </a>
             </li>
           </ul>
