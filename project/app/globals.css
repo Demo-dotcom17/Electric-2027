@@ -385,8 +385,12 @@ button,
 
   .contact-fly-button:hover,
   .contact-fly-button:focus-visible {
-    border-color: var(--corporate-green);
+    border-color: transparent;
     color: var(--corporate-navy);
+  }
+
+  .contact-fly-button:hover {
+    outline: none;
   }
 
   .contact-fly-button:hover .contact-fly-button__fill rect,
