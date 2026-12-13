@@ -90,6 +90,9 @@ export function Header() {
             )
           })}
           <Link href="/contact" className="contact-fly-button">
+            <svg className="contact-fly-button__fill" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+              <rect x="0" y="0" width="100" height="100" />
+            </svg>
             <span>Contact us</span>
           </Link>
         </div>
@@ -171,6 +174,9 @@ export function Header() {
               )
             })}
             <Link href="/contact" className="contact-fly-button mt-3" onClick={() => setIsOpen(false)}>
+              <svg className="contact-fly-button__fill" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+                <rect x="0" y="0" width="100" height="100" />
+              </svg>
               <span>Contact Us Today</span>
             </Link>
           </div>
