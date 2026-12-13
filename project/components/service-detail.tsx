@@ -101,9 +101,9 @@ export function ServiceDetail({
       <section className="service-content-row mx-auto grid max-w-7xl gap-8 border-t border-slate-400/70 px-5 py-14 md:grid-cols-[0.8fr_1.2fr] md:gap-12 md:px-10 md:py-20">
         <div>
           <h2 className="text-xl font-semibold leading-7 text-[#76aa3d] md:max-w-sm">Our {title.toLowerCase()} services</h2>
-          <p className="mt-4 max-w-sm text-sm leading-6 text-slate-600">Practical, safe and reliable work tailored to your property and project requirements.</p>
+          <p className="mt-4 max-w-sm text-base leading-6 text-slate-600">Practical, safe and reliable work tailored to your property and project requirements.</p>
         </div>
-        <ul className="service-feature-list self-center">
+        <ul className="service-feature-list self-center !text-base">
           {features.map((feature) => <li key={feature}>{feature}</li>)}
         </ul>
       </section>
@@ -111,10 +111,10 @@ export function ServiceDetail({
       <section className="service-content-row mx-auto grid max-w-7xl gap-8 border-t border-slate-400/70 px-5 py-14 md:grid-cols-[0.8fr_1.2fr] md:gap-12 md:px-10 md:py-20">
         <div>
           <h2 className="text-xl font-semibold leading-7 text-[#76aa3d] md:max-w-sm">A qualified team focused on quality and safety</h2>
-          <p className="mt-4 max-w-sm text-sm leading-6 text-slate-600">From the initial assessment to final testing, our licensed team keeps your project clear and well coordinated.</p>
+          <p className="mt-4 max-w-sm text-base leading-6 text-slate-600">From the initial assessment to final testing, our licensed team keeps your project clear and well coordinated.</p>
         </div>
         <div className="grid gap-4 sm:grid-cols-2">
-          {whyChoose.map((reason) => <p key={reason} className="border-l-2 border-[#8bc34a] pl-4 text-[15px] leading-6 text-slate-600">{reason}</p>)}
+          {whyChoose.map((reason) => <p key={reason} className="border-l-2 border-[#8bc34a] pl-4 text-base leading-6 text-slate-600">{reason}</p>)}
         </div>
       </section>
 
