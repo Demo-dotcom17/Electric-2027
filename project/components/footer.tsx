@@ -17,7 +17,7 @@ export function Footer() {
             Reliable electrical services for residential, commercial, industrial, and government projects across Maharashtra since 2001.
           </p>
           <a
-            href="https://www.linkedin.com/search/results/companies/?keywords=Omkar%20Electricals%20Kolhapur"
+            href="https://www.linkedin.com/in/omkar-electricals-kolhapur-762142456/?skipRedirect=true&contentTrackingId=6ckr6AVZR1mFx4%2BuhtB40w%3D%3D&viewName=premium-nav-upsell-text&upsellOrderOrigin=Tracking%3Av1%3Apremium_nav_upsell_text%3ANav%3AIn-Product"
             target="_blank"
             rel="noopener noreferrer"
             className="social-contact mt-4"
