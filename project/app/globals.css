@@ -699,6 +699,10 @@ main > section.max-w-7xl {
   list-style: disc;
 }
 
+.service-feature-list--text-base {
+  font-size: 1rem;
+}
+
 @media (min-width: 768px) {
   .service-feature-list {
     grid-template-columns: repeat(2, minmax(0, 1fr));
