@@ -345,7 +345,7 @@ button,
     width: fit-content;
     align-items: center;
     padding: 0.35rem 1.1rem;
-    border: 1px solid #e2e8f0;
+    border: 1px solid rgb(118, 170, 61);
     border-radius: 999px;
     background: transparent;
     color: var(--primary-foreground);
@@ -580,8 +580,8 @@ main > section.max-w-7xl {
   height: 34px;
   align-items: center;
   justify-content: center;
-  border-radius: 50%;
-  background: #343844;
+  border-radius: 0;
+  background: transparent;
   color: white;
   font-size: 0.72rem;
   font-weight: 800;
