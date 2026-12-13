@@ -16,15 +16,6 @@ export function Footer() {
           <p className="mt-5 max-w-xs text-sm leading-6 text-slate-300">
             Reliable electrical services for residential, commercial, industrial, and government projects across Maharashtra since 2001.
           </p>
-          <a
-            href="https://www.linkedin.com/in/omkar-electricals-kolhapur-762142456/?skipRedirect=true&contentTrackingId=6ckr6AVZR1mFx4%2BuhtB40w%3D%3D&viewName=premium-nav-upsell-text&upsellOrderOrigin=Tracking%3Av1%3Apremium_nav_upsell_text%3ANav%3AIn-Product"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="social-contact mt-4"
-            aria-label="Find Omkar Electricals on LinkedIn"
-          >
-            <Image src="/images/linkedin-logo.png" alt="" width={34} height={34} className="size-full object-contain" />
-          </a>
         </div>
 
         <div>
@@ -51,9 +42,18 @@ export function Footer() {
         <div className="lg:justify-self-end">
           <h2 className="footer-heading">Contact</h2>
           <ul className="footer-link-list">
-            <li><a href="https://wa.me/919209254245">WhatsApp our team</a></li>
-            <li><a href="tel:+917721027474">+91 77210 27474</a></li>
             <li><Link href="/contact">Visit our office</Link></li>
+            <li className="flex items-center gap-3 pt-2">
+              <a href="tel:+917721027474" className="social-contact !size-12 overflow-hidden" aria-label="Call Omkar Electricals at +91 77210 27474">
+                <Image src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/image-XoTgWLK6zGWNhTZhab3ckj1UERt238.png" alt="" width={48} height={48} className="size-full object-contain" />
+              </a>
+              <a href="https://www.linkedin.com/in/omkar-electricals-kolhapur-762142456/?skipRedirect=true&contentTrackingId=6ckr6AVZR1mFx4%2BuhtB40w%3D%3D&viewName=premium-nav-upsell-text&upsellOrderOrigin=Tracking%3Av1%3Apremium_nav_upsell_text%3ANav%3AIn-Product" target="_blank" rel="noopener noreferrer" className="social-contact !size-12 overflow-hidden" aria-label="Find Omkar Electricals on LinkedIn">
+                <Image src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/image-R5CYFWPWxuseubrf6cBc3okuBd8io4.png" alt="" width={48} height={48} className="size-full object-cover" />
+              </a>
+              <a href="https://wa.me/919209254245" target="_blank" rel="noopener noreferrer" className="social-contact !size-12 overflow-hidden" aria-label="WhatsApp Omkar Electricals">
+                <Image src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/image-CtknoigqD8gRdrur781C9SDC9eedQx.png" alt="" width={48} height={48} className="size-full object-cover" />
+              </a>
+            </li>
           </ul>
         </div>
       </div>
