@@ -580,8 +580,8 @@ main > section.max-w-7xl {
   height: 34px;
   align-items: center;
   justify-content: center;
-  border-radius: 50%;
-  background: #343844;
+  border-radius: 0;
+  background: transparent;
   color: white;
   font-size: 0.72rem;
   font-weight: 800;
