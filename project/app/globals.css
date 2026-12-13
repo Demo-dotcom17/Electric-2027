@@ -356,7 +356,7 @@ button,
     line-height: 1.5;
     text-transform: none;
     overflow: hidden;
-    transition: border-color 420ms ease, color 420ms ease, transform 200ms ease;
+    transition: color 420ms ease, transform 200ms ease;
   }
 
   .contact-fly-button__fill {
@@ -401,6 +401,10 @@ button,
   .contact-fly-button:focus-visible {
     outline: 2px solid var(--corporate-green);
     outline-offset: 2px;
+  }
+
+  .contact-fly-button:hover:focus-visible {
+    outline: none;
   }
 
   .contact-fly-button:active {
