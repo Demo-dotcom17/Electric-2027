@@ -317,26 +317,18 @@ button,
   transform: translateY(-1px);
 }
 
-.about-page .corporate-button {
+.about-page .corporate-button:not(.meet-team-button) {
   position: relative;
   padding-left: 3.5rem;
 }
 
-.about-page .corporate-button::before {
+.about-page .corporate-button:not(.meet-team-button)::before {
   position: absolute;
   left: 1.25rem;
   content: '→';
   color: currentColor;
   font-size: 1.25rem;
   line-height: 1;
-}
-
-.about-page .meet-team-button {
-  padding-left: 1.5rem;
-}
-
-.about-page .meet-team-button::before {
-  content: none;
 }
 
 .corporate-button-green {
