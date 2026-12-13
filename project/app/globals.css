@@ -317,12 +317,12 @@ button,
   transform: translateY(-1px);
 }
 
-.about-page .corporate-button {
+.about-page .corporate-button:not(.meet-team-button) {
   position: relative;
   padding-left: 3.5rem;
 }
 
-.about-page .corporate-button::before {
+.about-page .corporate-button:not(.meet-team-button)::before {
   position: absolute;
   left: 1.25rem;
   content: '→';
@@ -354,13 +354,14 @@ button,
     line-height: 1.5;
     text-transform: none;
     overflow: hidden;
-    transition: border-color 200ms ease, transform 200ms ease;
+    transition: border-color 200ms ease, background-color 200ms ease, color 200ms ease, transform 200ms ease;
   }
 
   .contact-fly-button:hover,
   .contact-fly-button:focus-visible {
     border-color: var(--corporate-green);
-    background: transparent;
+    background: var(--corporate-green);
+    color: var(--corporate-navy);
   }
 
   .contact-fly-button:focus-visible {
