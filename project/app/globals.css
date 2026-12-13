@@ -331,6 +331,14 @@ button,
   line-height: 1;
 }
 
+.about-page .meet-team-button {
+  padding-left: 1.5rem;
+}
+
+.about-page .meet-team-button::before {
+  content: none;
+}
+
 .corporate-button-green {
   background: var(--corporate-green);
   color: white;
