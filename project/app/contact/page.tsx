@@ -48,8 +48,7 @@ export default function Contact() {
               <div className="mt-10">
                 <h2 className="section-title-green text-2xl !font-medium md:text-3xl">Contact us online</h2>
                 <div className="mt-8 flex items-center gap-4">
-                  <Image src="/whatsapp-logo.png" alt="" width={48} height={48} className="size-12 shrink-0 object-contain" />
-                  <a href="https://wa.me/919209254245" className="inline-flex h-12 items-center justify-center rounded-[24px] bg-[#171727] px-6 py-0.5 text-center text-base font-medium tracking-[0.25px] text-white shadow-[rgba(60,64,67,0.3)_0_1px_3px_0,rgba(60,64,67,0.15)_0_4px_8px_3px] transition-[box-shadow,background-color] duration-300 select-none hover:bg-[#2a2a3c] hover:shadow-[rgba(60,64,67,0.3)_0_2px_3px_0,rgba(60,64,67,0.15)_0_6px_10px_4px] active:shadow-[rgba(60,64,67,0.3)_0_4px_4px_0,rgba(60,64,67,0.15)_0_8px_12px_6px] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#4285f4]">WhatsApp our team</a>
+                  <a href="https://wa.me/919209254245" className="inline-flex h-12 items-center justify-center gap-2 rounded-[24px] bg-[#171727] px-6 py-0.5 text-center text-base font-medium tracking-[0.25px] text-white shadow-[rgba(60,64,67,0.3)_0_1px_3px_0,rgba(60,64,67,0.15)_0_4px_8px_3px] transition-[box-shadow,background-color] duration-300 select-none hover:bg-[#2a2a3c] hover:shadow-[rgba(60,64,67,0.3)_0_2px_3px_0,rgba(60,64,67,0.15)_0_6px_10px_4px] active:shadow-[rgba(60,64,67,0.3)_0_4px_4px_0,rgba(60,64,67,0.15)_0_8px_12px_6px] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#4285f4]"><Image src="/whatsapp-logo.png" alt="" width={32} height={32} className="size-8 shrink-0 object-contain" />WhatsApp our team</a>
                 </div>
               </div>
             </div>
