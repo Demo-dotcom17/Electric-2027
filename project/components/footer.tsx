@@ -42,6 +42,7 @@ export function Footer() {
           <ul className="footer-link-list">
             <li><Link href="/about">About us</Link></li>
             <li><Link href="/team">Our team</Link></li>
+            <li><Link href="/certifications">Certifications</Link></li>
             <li><Link href="/careers">Careers</Link></li>
             <li><Link href="/privacy-policy">Privacy policy</Link></li>
           </ul>
