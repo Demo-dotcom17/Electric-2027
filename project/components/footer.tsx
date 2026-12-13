@@ -16,6 +16,15 @@ export function Footer() {
           <p className="mt-5 max-w-xs text-sm leading-6 text-slate-300">
             Reliable electrical services for residential, commercial, industrial, and government projects across Maharashtra since 2001.
           </p>
+          <a
+            href="https://www.linkedin.com/search/results/companies/?keywords=Omkar%20Electricals%20Kolhapur"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="social-contact mt-4"
+            aria-label="Find Omkar Electricals on LinkedIn"
+          >
+            <Image src="/images/linkedin-logo.png" alt="" width={34} height={34} className="size-full object-contain" />
+          </a>
         </div>
 
         <div>

@@ -585,11 +585,11 @@ main > section.max-w-7xl {
   color: white;
   font-size: 0.72rem;
   font-weight: 800;
-  transition: background-color 180ms ease;
 }
 
-.social-contact:hover {
-  background: var(--corporate-green-dark);
+.social-contact:focus-visible {
+  outline: 2px solid var(--corporate-green);
+  outline-offset: 3px;
 }
 
 .social-dot {
