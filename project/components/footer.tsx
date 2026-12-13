@@ -23,7 +23,7 @@ export function Footer() {
             className="social-contact mt-4"
             aria-label="Find Omkar Electricals on LinkedIn"
           >
-            <span className="linkedin-mark" aria-hidden="true">in</span>
+            <Image src="/images/linkedin-logo.png" alt="" width={34} height={34} className="size-full object-contain" />
           </a>
         </div>
 

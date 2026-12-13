@@ -597,12 +597,6 @@ main > section.max-w-7xl {
   outline-offset: 3px;
 }
 
-.linkedin-mark {
-  font-size: 0.95rem;
-  font-weight: 800;
-  line-height: 1;
-}
-
 .social-dot {
   display: inline-flex;
   width: 30px;
