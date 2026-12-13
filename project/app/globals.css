@@ -694,13 +694,9 @@ main > section.max-w-7xl {
   gap: 0.7rem;
   padding-left: 1.25rem;
   color: #475569;
-  font-size: 0.95rem;
+  font-size: 1rem;
   line-height: 1.6;
   list-style: disc;
-}
-
-.service-feature-list--text-base {
-  font-size: 1rem;
 }
 
 @media (min-width: 768px) {
