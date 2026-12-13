@@ -2,6 +2,7 @@ import { Analytics } from '@vercel/analytics/next'
 import type { Metadata, Viewport } from 'next'
 import { Geist, Inter, Lato, Playfair_Display, Manrope } from 'next/font/google'
 import { Quicksand } from 'next/font/google'
+import { SplashScreen } from '@/components/splash-screen'
 import './globals.css'
 
 const geist = Geist({ subsets: ['latin'], variable: '--font-geist' })
@@ -50,6 +51,7 @@ export default function RootLayout({
     <html lang="en" className={`bg-background ${fontClassName} light`} style={{ colorScheme: 'light' }}>
       <body className="antialiased">
         {children}
+        <SplashScreen />
         {process.env.NODE_ENV === 'production' && <Analytics />}
       </body>
     </html>
