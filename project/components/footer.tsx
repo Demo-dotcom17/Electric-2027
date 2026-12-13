@@ -45,13 +45,13 @@ export function Footer() {
             <li><Link href="/contact">Visit our office</Link></li>
             <li className="flex items-center gap-3 pt-2">
               <a href="tel:+917721027474" className="social-contact !size-10 overflow-hidden" aria-label="Call Omkar Electricals at +91 77210 27474">
-                <Image src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/image-XoTgWLK6zGWNhTZhab3ckj1UERt238.png" alt="" width={30} height={30} className="size-full object-contain" />
+                <Image src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/image-nU1M5cFfydh6YSjwtgZJCyFOw0JWo4.png" alt="" width={25} height={25} className="size-[25px] object-contain" />
               </a>
               <a href="https://www.linkedin.com/in/omkar-electricals-kolhapur-762142456/?skipRedirect=true&contentTrackingId=6ckr6AVZR1mFx4%2BuhtB40w%3D%3D&viewName=premium-nav-upsell-text&upsellOrderOrigin=Tracking%3Av1%3Apremium_nav_upsell_text%3ANav%3AIn-Product" target="_blank" rel="noopener noreferrer" className="social-contact !size-10 overflow-hidden" aria-label="Find Omkar Electricals on LinkedIn">
-                <Image src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/image-R5CYFWPWxuseubrf6cBc3okuBd8io4.png" alt="" width={30} height={30} className="size-full object-cover" />
+                <Image src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/image-R5CYFWPWxuseubrf6cBc3okuBd8io4.png" alt="" width={25} height={25} className="size-[25px] object-cover" />
               </a>
               <a href="https://wa.me/919209254245" target="_blank" rel="noopener noreferrer" className="social-contact !size-10 overflow-hidden" aria-label="WhatsApp Omkar Electricals">
-                <Image src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/image-CtknoigqD8gRdrur781C9SDC9eedQx.png" alt="" width={30} height={30} className="size-full object-cover" />
+                <Image src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/image-CtknoigqD8gRdrur781C9SDC9eedQx.png" alt="" width={25} height={25} className="size-[25px] object-cover" />
               </a>
             </li>
           </ul>
