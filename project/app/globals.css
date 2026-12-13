@@ -749,7 +749,7 @@ main > section.max-w-7xl {
   inset: 0;
   display: grid;
   place-items: center;
-  background: var(--corporate-navy);
+  background: white;
   animation: site-splash-in-out 2300ms cubic-bezier(0.2, 0.75, 0.25, 1) both;
 }
 
@@ -759,6 +759,12 @@ main > section.max-w-7xl {
   background: white;
   padding: 1rem;
   animation: site-splash-logo 2300ms cubic-bezier(0.2, 0.75, 0.25, 1) both;
+}
+
+@media (max-width: 640px) {
+  .site-splash__logo-plate {
+    width: min(70vw, 26rem);
+  }
 }
 
 @keyframes site-splash-in-out {
