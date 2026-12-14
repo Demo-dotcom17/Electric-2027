@@ -44,10 +44,10 @@ export function Footer() {
           <ul className="footer-link-list">
             <li><Link href="/contact">Visit our office</Link></li>
             <li className="flex items-center gap-1 pt-2">
-              <a href="https://www.linkedin.com/in/omkar-electricals-kolhapur-762142456/?skipRedirect=true&contentTrackingId=6ckr6AVZR1mFx4%2BuhtB40w%3D%3D&viewName=premium-nav-upsell-text&upsellOrderOrigin=Tracking%3Av1%3Apremium_nav_upsell_text%3ANav%3AIn-Product" target="_blank" rel="noopener noreferrer" className="social-contact !size-10 overflow-hidden" aria-label="Find Omkar Electricals on LinkedIn">
+              <a href="https://www.linkedin.com/in/omkar-electricals-kolhapur-762142456/?skipRedirect=true&contentTrackingId=6ckr6AVZR1mFx4%2BuhtB40w%3D%3D&viewName=premium-nav-upsell-text&upsellOrderOrigin=Tracking%3Av1%3Apremium_nav_upsell_text%3ANav%3AIn-Product" target="_blank" rel="noopener noreferrer" className="social-contact !size-10 !justify-start overflow-hidden" aria-label="Find Omkar Electricals on LinkedIn">
                 <Image src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/image-R5CYFWPWxuseubrf6cBc3okuBd8io4.png" alt="" width={25} height={25} className="size-[25px] object-cover" />
               </a>
-              <a href="https://wa.me/919209254245" target="_blank" rel="noopener noreferrer" className="social-contact !size-10 overflow-hidden" aria-label="WhatsApp Omkar Electricals">
+              <a href="https://wa.me/919209254245" target="_blank" rel="noopener noreferrer" className="social-contact !size-10 !justify-start overflow-hidden" aria-label="WhatsApp Omkar Electricals">
                 <Image src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/image-CtknoigqD8gRdrur781C9SDC9eedQx.png" alt="" width={25} height={25} className="size-[25px] object-cover" />
               </a>
             </li>
