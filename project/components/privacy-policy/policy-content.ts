@@ -23,7 +23,7 @@ export const policyHeroText =
 export const policyIntro =
   "At Omkar Electricals, we are committed to protecting your privacy and ensuring that your personal information is handled responsibly, securely, and transparently. We value the trust you place in us when you visit our website, contact us, request information, or explore our electrical contracting services. This Privacy Policy explains how we collect, use, store, protect, and, where necessary, disclose information obtained through your interaction with our website."
 
-export const policyLastUpdated = "December 2, 2026"
+export const policyLastUpdated = "December 15, 2026"
 
 export const policySections: PolicySectionData[] = [
   {
