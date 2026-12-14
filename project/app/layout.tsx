@@ -1,10 +1,10 @@
 import { Analytics } from '@vercel/analytics/next'
 import type { Metadata, Viewport } from 'next'
-import { Geist } from 'next/font/google'
+import { Inter } from 'next/font/google'
 import { SplashScreen } from '@/components/splash-screen'
 import './globals.css'
 
-const geist = Geist({ subsets: ['latin'], variable: '--font-geist' })
+const inter = Inter({ subsets: ['latin'], variable: '--font-inter' })
 
 export const metadata: Metadata = {
   title: 'Omkar Electricals | Electrical Contractors in Maharashtra',
@@ -40,7 +40,7 @@ export default function RootLayout({
   children: React.ReactNode
 }>) {
   return (
-    <html lang="en" className={`bg-background ${geist.variable} font-sans light`} style={{ colorScheme: 'light' }}>
+    <html lang="en" className={`bg-background ${inter.variable} font-sans light`} style={{ colorScheme: 'light' }}>
       <body className="font-sans antialiased">
         {children}
         <SplashScreen />
