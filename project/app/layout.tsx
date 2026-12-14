@@ -1,18 +1,10 @@
 import { Analytics } from '@vercel/analytics/next'
 import type { Metadata, Viewport } from 'next'
-import { Geist, Inter, Lato, Playfair_Display, Manrope } from 'next/font/google'
-import { Quicksand } from 'next/font/google'
+import { Geist } from 'next/font/google'
 import { SplashScreen } from '@/components/splash-screen'
 import './globals.css'
 
 const geist = Geist({ subsets: ['latin'], variable: '--font-geist' })
-const inter = Inter({ subsets: ['latin'], variable: '--font-inter' })
-const quicksand = Quicksand({ subsets: ['latin'], variable: '--font-quicksand' })
-const lato = Lato({ weight: ['400', '700'], subsets: ['latin'], variable: '--font-lato' })
-const playfairDisplay = Playfair_Display({ subsets: ['latin'], variable: '--font-playfair-display' })
-const manrope = Manrope({ subsets: ['latin'], variable: '--font-manrope' })
-
-const fontClassName = `${geist.variable} ${inter.variable} ${quicksand.variable} ${lato.variable} ${playfairDisplay.variable} ${manrope.variable}`
 
 export const metadata: Metadata = {
   title: 'Omkar Electricals | Electrical Contractors in Maharashtra',
@@ -48,8 +40,8 @@ export default function RootLayout({
   children: React.ReactNode
 }>) {
   return (
-    <html lang="en" className={`bg-background ${fontClassName} light`} style={{ colorScheme: 'light' }}>
-      <body className="antialiased">
+    <html lang="en" className={`bg-background ${geist.variable} font-sans light`} style={{ colorScheme: 'light' }}>
+      <body className="font-sans antialiased">
         {children}
         <SplashScreen />
         {process.env.NODE_ENV === 'production' && <Analytics />}
