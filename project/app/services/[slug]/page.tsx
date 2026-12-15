@@ -1,6 +1,7 @@
 import { Header } from '@/components/header'
 import { Footer } from '@/components/footer'
 import { ServiceDetail } from '@/components/service-detail'
+import { ElectricalAuditDetail } from '@/components/electrical-audit-detail'
 import { TrustedBrands } from '@/components/trusted-brands'
 import { servicesData, getServiceBySlug } from '@/lib/services-data'
 import { notFound } from 'next/navigation'
@@ -41,7 +42,10 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
       <Header />
       <main>
         {/* Service detail page using the shared residential-style layout */}
-        <ServiceDetail
+        {service.slug === 'electrical-audit' ? (
+          <ElectricalAuditDetail />
+        ) : (
+          <ServiceDetail
           slug={service.slug}
           title={service.title}
           intro={service.intro}
@@ -50,7 +54,8 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
           features={service.features}
           whyChoose={service.whyChoose}
           image={service.image}
-        />
+          />
+        )}
         <TrustedBrands />
       </main>
       <Footer />
