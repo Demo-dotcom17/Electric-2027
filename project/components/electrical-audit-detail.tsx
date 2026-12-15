@@ -70,7 +70,7 @@ export function ElectricalAuditDetail() {
       <section className="bg-slate-50 px-5 py-14 md:px-10 md:py-20" aria-labelledby="audit-scope-title">
         <div className="mx-auto max-w-7xl">
           <p className="text-sm font-semibold uppercase tracking-[0.14em] text-slate-900">Our process</p>
-          <h2 id="audit-scope-title" className="mt-3 text-balance text-xl font-semibold leading-tight bg-[#76aa3d] text-slate-900">What Our Electrical Audit Covers</h2>
+          <h2 id="audit-scope-title" className="mt-3 text-balance text-xl font-semibold leading-tight bg-slate-50 text-slate-900">What Our Electrical Audit Covers</h2>
           <div className="mt-10 grid gap-x-12 gap-y-0 md:grid-cols-2">
             {auditScope.map((item, index) => (
               <article key={item.title} className="flex gap-5 border-t border-slate-300 py-6">
