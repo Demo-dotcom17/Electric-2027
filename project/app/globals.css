@@ -305,6 +305,11 @@ body {
   transition: background-color 180ms ease, transform 180ms ease;
 }
 
+.meet-team-button {
+  padding-left: 30px;
+  padding-right: 40px;
+}
+
 button,
 [role='button'],
 [data-slot='button'],
@@ -321,6 +326,10 @@ button,
 .about-page .corporate-button:not(.meet-team-button) {
   position: relative;
   padding-left: 3.5rem;
+}
+
+.about-page .corporate-button.about-contact-button {
+  padding-left: 49px;
 }
 
 .about-page .corporate-button:not(.meet-team-button)::before {
@@ -878,7 +887,7 @@ main > section.max-w-7xl {
 }
 
 .about-why-choose {
-  background: var(--secondary);
+  background: transparent;
   padding: 4rem 1.25rem;
 }
 
@@ -890,7 +899,7 @@ main > section.max-w-7xl {
 
 .about-why-choose__title {
   margin: 0 0 3rem;
-  color: var(--corporate-green-dark);
+  color: var(--corporate-green);
   font-size: clamp(1.75rem, 3vw, 2.25rem);
   font-weight: 600;
   line-height: 1.25;
@@ -908,14 +917,14 @@ main > section.max-w-7xl {
 }
 
 .about-why-choose__item {
-  border-left: 4px solid var(--corporate-green-dark);
+  border-left: 4px solid var(--corporate-green);
   padding-left: 1.25rem;
 }
 
 .about-why-choose__item-title {
   margin: 0 0 0.5rem;
   color: var(--corporate-navy);
-  font-size: 1.25rem;
+  font-size: 1.125rem;
   font-weight: 600;
   line-height: 1.4;
 }

@@ -1,4 +1,5 @@
 import { BrandCarousel } from '@/components/brand-carousel'
+import { AdditionalServicesOfferings } from '@/components/additional-services-offerings'
 
 interface SharedServiceSectionsProps {
   showAdditionalServices?: boolean
@@ -8,57 +9,7 @@ export function SharedServiceSections({ showAdditionalServices = false }: Shared
   return (
     <>
       {/* Additional Services */}
-      {showAdditionalServices && (
-        <section className="bg-secondary py-16 md:py-24 px-4">
-        <div className="max-w-7xl mx-auto">
-          <h2 className="text-3xl md:text-4xl font-medium text-foreground mb-8 font-geist">
-            Additional Services We Offer
-          </h2>
-
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-8 font-geist">
-            {[
-              {
-                title: 'Electrical Cable Laying',
-                description: 'Professional cable installation and routing for optimal safety and performance.',
-              },
-              {
-                title: 'Concealed Wiring',
-                description: 'Hidden wiring solutions that maintain aesthetic appeal while ensuring safety.',
-              },
-              {
-                title: 'Rewiring and/or upgrading existing facilities',
-                description: 'Upgrade and modernize existing electrical systems for safe, reliable, and efficient performance.',
-              },
-              {
-                title: 'Routine maintenance',
-                description: 'Regular electrical maintenance to ensure safe, efficient, and uninterrupted operations.',
-              },
-              {
-                title: 'Solar Installation',
-                description: 'Renewable energy solutions with professional solar panel installation and setup.',
-              },
-              {
-                title: 'Lighting Design',
-                description: 'Comprehensive lighting solutions tailored to your space and requirements.',
-              },
-              {
-                title: 'Emergency services',
-                description: 'Immediate electrical assistance for emergencies, ensuring safety and uninterrupted operations.',
-              },
-              {
-                title: 'Top-to-bottom efficiency analysis',
-                description: 'Detailed electrical efficiency analysis for reliable and cost-effective operations.',
-              },
-            ].map((item) => (
-              <div key={item.title} className="bg-white p-6 rounded-lg">
-                <h3 className="text-xl text-foreground mb-3" style={{ fontWeight: '500' }}>{item.title}</h3>
-                <p className="text-gray-600">{item.description}</p>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-      )}
+      {showAdditionalServices && <AdditionalServicesOfferings />}
 
       {/* Trusted Brands & Partners */}
       <BrandCarousel />

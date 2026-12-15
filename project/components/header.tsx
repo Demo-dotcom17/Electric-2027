@@ -22,9 +22,12 @@ const aboutItems: NavDropdownItem[] = [
   { href: '/certifications', label: 'Certifications' },
 ]
 
+const additionalServicesItem: NavDropdownItem = { href: '/services/additional-services', label: 'Additional Services' }
+
 const serviceItems: NavDropdownItem[] = [
   { href: '/services', label: 'All services', emphasis: true },
   ...servicesData.map((service) => ({ href: `/services/${service.slug}`, label: service.title })),
+  additionalServicesItem,
 ]
 
 const dropdownItemsByHref: Partial<Record<string, NavDropdownItem[]>> = {
@@ -162,6 +165,9 @@ export function Header() {
                           {service.title}
                         </Link>
                       ))}
+                      <Link href={additionalServicesItem.href} className="py-2 text-sm text-slate-200 hover:text-lime-400 focus-visible:text-lime-400" onClick={() => setIsOpen(false)}>
+                        {additionalServicesItem.label}
+                      </Link>
                     </div>
                   </div>
                 )

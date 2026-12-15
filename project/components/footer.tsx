@@ -24,6 +24,7 @@ export function Footer() {
             {servicesData.map((service) => (
               <li key={service.id}><Link href={`/services/${service.slug}`}>{service.title}</Link></li>
             ))}
+            <li><Link href="/services/additional-services">Additional Services</Link></li>
             <li><Link href="/area-of-work">Area of work</Link></li>
           </ul>
         </div>
