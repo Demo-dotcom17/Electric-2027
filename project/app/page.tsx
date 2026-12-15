@@ -45,14 +45,15 @@ export default function Home() {
                   <AboutFlyButton />
                 </div>
               </div>
-              <div className="relative mx-auto aspect-[4/5] w-full max-w-md overflow-hidden rounded-xl md:mx-0 md:max-w-none">
+              <div className="mx-auto w-full md:mx-0 md:justify-self-end">
                 <Image
                   src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/image-EPVX3jccqHSwWfAaXVUxHQRndfdB5F.png"
                   alt="Electrician in an orange hard hat installing a ceiling light inside a modern room."
-                  fill
+                  width={1122}
+                  height={1402}
                   priority
-                  sizes="(max-width: 768px) 100vw, 42vw"
-                  className="object-cover"
+                  sizes="(max-width: 768px) 100vw, 420px"
+                  className="h-auto w-full max-w-[420px] rounded-xl"
                 />
               </div>
             </div>
