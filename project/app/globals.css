@@ -917,7 +917,7 @@ main > section.max-w-7xl {
 }
 
 .about-why-choose__item {
-  border-left: 4px solid var(--corporate-green-dark);
+  border-left: 4px solid var(--corporate-green);
   padding-left: 1.25rem;
 }
 

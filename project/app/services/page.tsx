@@ -44,6 +44,16 @@ export default function Services() {
           </div>
         </section>
 
+        <section className="px-5 py-12 md:px-10 md:py-14">
+          <div className="mx-auto flex max-w-7xl flex-col gap-6 border-t border-border pt-10 md:flex-row md:items-center md:justify-between">
+            <div>
+              <h2 className="text-2xl font-semibold text-foreground">Additional Services</h2>
+              <p className="mt-3 max-w-3xl text-base leading-7 text-muted-foreground">Explore specialist safety, cabling and power-distribution solutions alongside our core electrical services.</p>
+            </div>
+            <Link href="/services/additional-services" className="service-green-button w-fit !text-base !font-medium">View Additional Services</Link>
+          </div>
+        </section>
+
         <section className="service-emergency-band px-5 py-12 text-white md:px-10 md:py-14">
           <div className="mx-auto flex max-w-7xl flex-col gap-6 md:flex-row md:items-center md:justify-between">
             <div>
