@@ -36,15 +36,15 @@ const offerings = [
 export function AdditionalServicesOfferings() {
   return (
     <section className="bg-secondary px-5 py-14 md:px-10 md:py-20" aria-labelledby="additional-services-offerings-title">
-      <div className="mx-auto max-w-7xl">
-        <h2 id="additional-services-offerings-title" className="section-title-green mb-8 text-3xl !font-semibold md:text-4xl">
+      <div className="mx-auto max-w-7xl font-medium">
+        <h2 id="additional-services-offerings-title" className="section-title-green mb-8 text-3xl !font-medium !text-[var(--corporate-green-dark)] md:text-3xl">
           Additional Services We Offer
         </h2>
         <div className="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
           {offerings.map((offering) => (
             <article key={offering.title} className="h-full border border-border bg-card p-6">
               <h3 className="mb-3 text-lg font-semibold text-card-foreground">{offering.title}</h3>
-              <p className="text-sm leading-6 text-muted-foreground">{offering.description}</p>
+              <p className="text-base leading-6 text-muted-foreground">{offering.description}</p>
             </article>
           ))}
         </div>
