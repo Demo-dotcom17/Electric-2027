@@ -578,7 +578,7 @@ button,
 }
 
 .trusted-partners__title {
-  color: var(--corporate-navy);
+  color: var(--corporate-green-dark);
   font-size: clamp(1.65rem, 3vw, 2.25rem);
   font-weight: 600;
   line-height: 1.25;
@@ -589,7 +589,7 @@ button,
 .trusted-partners__description {
   max-width: 44rem;
   margin: 1rem auto 2.25rem;
-  color: #626873;
+  color: lab(35.5623 -1.74978 -15.4316);
   font-size: 1rem;
   line-height: 1.6;
   text-align: center;
@@ -875,6 +875,64 @@ main > section.max-w-7xl {
 .section-title-green {
   color: var(--corporate-green);
   font-weight: 800;
+}
+
+.about-why-choose {
+  background: var(--secondary);
+  padding: 4rem 1.25rem;
+}
+
+.about-why-choose__container {
+  width: 100%;
+  max-width: 80rem;
+  margin-inline: auto;
+}
+
+.about-why-choose__title {
+  margin: 0 0 3rem;
+  color: var(--corporate-green-dark);
+  font-size: clamp(1.75rem, 3vw, 2.25rem);
+  font-weight: 600;
+  line-height: 1.25;
+  text-align: center;
+  text-wrap: balance;
+}
+
+.about-why-choose__grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.about-why-choose__item {
+  border-left: 4px solid var(--corporate-green-dark);
+  padding-left: 1.25rem;
+}
+
+.about-why-choose__item-title {
+  margin: 0 0 0.5rem;
+  color: var(--corporate-navy);
+  font-size: 1.25rem;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.about-why-choose__item-description {
+  margin: 0;
+  color: #626873;
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+@media (min-width: 48rem) {
+  .about-why-choose__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: 3rem;
+    row-gap: 2.5rem;
+  }
 }
 
 .corporate-card {
