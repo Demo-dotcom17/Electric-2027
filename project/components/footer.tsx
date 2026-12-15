@@ -21,10 +21,9 @@ export function Footer() {
         <div>
           <h2 className="footer-heading">Services</h2>
           <ul className="footer-link-list">
-            {servicesData.filter((service) => service.slug !== 'electrical-audit').map((service) => (
+            {servicesData.map((service) => (
               <li key={service.id}><Link href={`/services/${service.slug}`}>{service.title}</Link></li>
             ))}
-            <li><Link href="/services/electrical-audit">Electrical Audit</Link></li>
             <li><Link href="/services/additional-services">Additional Services</Link></li>
             <li><Link href="/area-of-work">Area of work</Link></li>
           </ul>
