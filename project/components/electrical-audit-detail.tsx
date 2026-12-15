@@ -61,16 +61,16 @@ export function ElectricalAuditDetail() {
           />
         </div>
         <div className="self-center">
-          <p className="text-sm font-semibold uppercase tracking-[0.14em] text-[#76aa3d]">electrical audits</p>
-          <h2 className="mt-3 max-w-xl text-balance text-xl font-semibold leading-tight text-slate-900">Comprehensive Electrical Inspection &amp; Assessment</h2>
+          <p className="text-sm font-semibold uppercase tracking-[0.14em] text-slate-900">electrical audits</p>
+          <h2 className="mt-3 max-w-xl text-balance text-xl font-semibold leading-tight text-[#76aa3d]">Comprehensive Electrical Inspection &amp; Assessment</h2>
           <p className="mt-6 text-left text-base leading-[1.5] text-slate-600">Our electrical audit services involve a comprehensive and systematic inspection of electrical systems, equipment, and installations to evaluate their safety, performance, and efficiency. We identify potential electrical hazards, operational issues, and energy inefficiencies, providing practical recommendations and corrective measures to reduce energy losses, improve operational reliability, and ensure compliance with applicable electrical standards across commercial and industrial facilities.</p>
         </div>
       </section>
 
       <section className="bg-slate-50 px-5 py-14 md:px-10 md:py-20" aria-labelledby="audit-scope-title">
         <div className="mx-auto max-w-7xl">
-          <p className="text-sm font-semibold uppercase tracking-[0.14em] text-[#638b31]">Our process</p>
-          <h2 id="audit-scope-title" className="mt-3 text-balance text-xl font-semibold leading-tight text-slate-900">What Our Electrical Audit Covers</h2>
+          <p className="text-sm font-semibold uppercase tracking-[0.14em] text-slate-900">Our process</p>
+          <h2 id="audit-scope-title" className="mt-3 text-balance text-xl font-semibold leading-tight bg-[#76aa3d] text-slate-900">What Our Electrical Audit Covers</h2>
           <div className="mt-10 grid gap-x-12 gap-y-0 md:grid-cols-2">
             {auditScope.map((item, index) => (
               <article key={item.title} className="flex gap-5 border-t border-slate-300 py-6">
@@ -87,8 +87,8 @@ export function ElectricalAuditDetail() {
 
       <section className="mx-auto grid max-w-7xl gap-8 px-5 py-14 md:grid-cols-[0.85fr_1.15fr] md:gap-12 md:px-10 md:py-20">
         <div>
-          <p className="text-sm font-semibold uppercase tracking-[0.14em] text-[#638b31]">Why Omkar Electricals</p>
-          <h2 className="mt-3 max-w-sm text-balance text-xl font-semibold leading-tight text-slate-900">Why Choose Our Electrical Audit Services?</h2>
+          <p className="text-sm font-semibold uppercase tracking-[0.14em] text-slate-900">Why Omkar Electricals</p>
+          <h2 className="mt-3 max-w-sm text-balance text-xl font-semibold leading-tight text-[#76aa3d]">Why Choose Our Electrical Audit Services?</h2>
         </div>
         <ul className="grid gap-4 sm:grid-cols-2">
           {reasons.map((reason) => (
@@ -99,7 +99,7 @@ export function ElectricalAuditDetail() {
 
       <section className="bg-[#f5f7f2] px-5 py-14 md:px-10 md:py-20">
         <div className="mx-auto grid max-w-7xl gap-6 md:grid-cols-[0.85fr_1.15fr] md:gap-12">
-          <h2 className="text-balance text-xl font-semibold leading-tight text-slate-900">Safer Systems. Smarter Energy. Better Performance.</h2>
+          <h2 className="text-balance text-xl font-semibold leading-tight text-[#76aa3d]">Safer Systems. Smarter Energy. Better Performance.</h2>
           <p className="self-center text-base leading-[1.5] text-slate-600">We are committed to helping businesses and property owners maintain safe, efficient, and dependable electrical infrastructure. Through detailed inspections and practical recommendations, we help minimize electrical risks, improve system performance, and support long-term operational reliability.</p>
         </div>
       </section>
