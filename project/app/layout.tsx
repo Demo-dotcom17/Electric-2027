@@ -1,7 +1,6 @@
 import { Analytics } from '@vercel/analytics/next'
 import type { Metadata, Viewport } from 'next'
 import { Inter } from 'next/font/google'
-import { SplashScreen } from '@/components/splash-screen'
 import './globals.css'
 
 const inter = Inter({ subsets: ['latin'], variable: '--font-inter' })
@@ -43,7 +42,6 @@ export default function RootLayout({
     <html lang="en" className={`bg-background ${inter.variable} font-sans light`} style={{ colorScheme: 'light' }}>
       <body className="font-sans antialiased">
         {children}
-        <SplashScreen />
         {process.env.NODE_ENV === 'production' && <Analytics />}
       </body>
     </html>
