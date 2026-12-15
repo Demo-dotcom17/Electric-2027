@@ -59,10 +59,10 @@ export function BrandCarousel() {
       <div className="max-w-7xl mx-auto">
         {/* Header */}
         <div className="text-center mb-12">
-          <h2 className="text-3xl md:text-4xl font-semibold text-foreground mb-3" style={{ fontFamily: '"Manrope", sans-serif' }}>
+          <h2 className="text-3xl md:text-4xl font-semibold text-foreground mb-3" style={{ fontFamily: '"Manrope", sans-serif', color: '#76aa3d' }}>
             Trusted Brands & Partners
           </h2>
-          <p className="text-gray-600 max-w-2xl mx-auto font-geist">
+          <p className="text-gray-600 max-w-2xl mx-auto font-geist" style={{ color: 'lab(35.5623 -1.74978 -15.4316)' }}>
             We proudly partner with leading electrical brands to deliver reliable, high-quality, and
             industry-standard solutions.
           </p>
