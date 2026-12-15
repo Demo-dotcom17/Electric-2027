@@ -564,6 +564,144 @@ button,
   }
 }
 
+.trusted-partners {
+  overflow: hidden;
+  background: var(--corporate-paper);
+  padding-block: 4rem 3rem;
+}
+
+.trusted-partners__container {
+  width: 100%;
+  max-width: 80rem;
+  margin-inline: auto;
+  padding-inline: 1.25rem;
+}
+
+.trusted-partners__title {
+  color: var(--corporate-green-dark);
+  font-size: clamp(1.65rem, 3vw, 2.25rem);
+  font-weight: 600;
+  line-height: 1.25;
+  text-align: center;
+  text-wrap: balance;
+}
+
+.trusted-partners__description {
+  max-width: 44rem;
+  margin: 1rem auto 2.25rem;
+  color: lab(35.5623 -1.74978 -15.4316);
+  font-size: 1rem;
+  line-height: 1.6;
+  text-align: center;
+  text-wrap: pretty;
+}
+
+.trusted-partners__viewport {
+  overflow: hidden;
+  width: 100%;
+}
+
+.trusted-partners__viewport:focus-visible {
+  border-radius: 0.75rem;
+  outline: 2px solid var(--corporate-green-dark);
+  outline-offset: 4px;
+}
+
+.trusted-partners__track {
+  display: flex;
+  width: max-content;
+  animation: trusted-partners-scroll 40s linear infinite;
+}
+
+.trusted-partners__group {
+  display: flex;
+  flex: 0 0 auto;
+  align-items: center;
+  gap: 3.75rem;
+  margin: 0;
+  padding: 0.75rem 1.25rem 1rem 0;
+  list-style: none;
+}
+
+.trusted-partners__card {
+  display: flex;
+  width: 12.5rem;
+  height: 12.5rem;
+  flex: 0 0 12.5rem;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  border: 1px solid #e8ded4;
+  border-radius: 0.875rem;
+  background: #fff;
+  box-shadow: 0 2px 8px rgb(66 45 28 / 5%);
+  transition: transform 180ms ease, border-color 180ms ease, box-shadow 180ms ease;
+}
+
+.trusted-partners__card:hover {
+  transform: translateY(-3px);
+  border-color: #d9c9ba;
+  box-shadow: 0 8px 18px rgb(66 45 28 / 9%);
+}
+
+.trusted-partners__card img {
+  display: block;
+  width: 84%;
+  height: 84%;
+  object-fit: contain;
+  object-position: center;
+}
+
+.trusted-partners[data-motion-enabled='true'] .trusted-partners__track {
+  animation-name: trusted-partners-scroll;
+}
+
+.trusted-partners[data-motion-enabled='false'] .trusted-partners__track {
+  animation: none;
+}
+
+.trusted-partners[data-motion-enabled='false'] .trusted-partners__group[aria-hidden='true'] {
+  display: none;
+}
+
+.trusted-partners[data-motion-enabled='false'] .trusted-partners__viewport {
+  overflow-x: auto;
+  overscroll-behavior-inline: contain;
+}
+
+@keyframes trusted-partners-scroll {
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+@media (max-width: 640px) {
+  .trusted-partners {
+    padding-block: 3.25rem 2.5rem;
+  }
+
+  .trusted-partners__description {
+    margin-bottom: 1.5rem;
+  }
+
+  .trusted-partners__group {
+    gap: 1.5rem;
+    padding-right: 1rem;
+  }
+
+  .trusted-partners__card {
+    width: 11.5rem;
+    height: 11.5rem;
+    flex-basis: 11.5rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .trusted-partners__card {
+    transition: none;
+  }
+}
+
 main > section:has(> .max-w-7xl) {
   padding-inline: 0;
 }
@@ -737,6 +875,64 @@ main > section.max-w-7xl {
 .section-title-green {
   color: var(--corporate-green);
   font-weight: 800;
+}
+
+.about-why-choose {
+  background: var(--secondary);
+  padding: 4rem 1.25rem;
+}
+
+.about-why-choose__container {
+  width: 100%;
+  max-width: 80rem;
+  margin-inline: auto;
+}
+
+.about-why-choose__title {
+  margin: 0 0 3rem;
+  color: var(--corporate-green-dark);
+  font-size: clamp(1.75rem, 3vw, 2.25rem);
+  font-weight: 600;
+  line-height: 1.25;
+  text-align: center;
+  text-wrap: balance;
+}
+
+.about-why-choose__grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.about-why-choose__item {
+  border-left: 4px solid var(--corporate-green-dark);
+  padding-left: 1.25rem;
+}
+
+.about-why-choose__item-title {
+  margin: 0 0 0.5rem;
+  color: var(--corporate-navy);
+  font-size: 1.25rem;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.about-why-choose__item-description {
+  margin: 0;
+  color: #626873;
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+@media (min-width: 48rem) {
+  .about-why-choose__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: 3rem;
+    row-gap: 2.5rem;
+  }
 }
 
 .corporate-card {

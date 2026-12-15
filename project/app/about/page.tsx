@@ -1,6 +1,7 @@
 import Link from 'next/link'
 import { Header } from '@/components/header'
 import { Footer } from '@/components/footer'
+import { AboutWhyChoose } from '@/components/about-why-choose'
 
 export const metadata = {
   title: 'About Omkar Electricals | Our Story',
@@ -135,6 +136,8 @@ export default function About() {
             ))}
           </div>
         </section>
+
+        <AboutWhyChoose />
 
         <section className="bg-[#333741] px-5 py-16 text-white md:px-10 md:py-20">
           <div className="mx-auto grid max-w-7xl gap-8 md:grid-cols-[0.8fr_1.2fr] md:items-center">
