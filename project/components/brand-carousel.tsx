@@ -33,7 +33,7 @@ const brands = [
   },
   {
     name: 'M-Seal',
-    logo: 'https://hebbkx1anhila5yf.public.blob.vercel-storage.com/image-c1uSHIa1w9EgdprO6bzb8SnBK01Dan.png',
+    logo: '/m-seal-logo.png',
   },
   {
     name: 'Havells',
@@ -44,8 +44,8 @@ const brands = [
     logo: 'https://hebbkx1anhila5yf.public.blob.vercel-storage.com/image-bmlRBMATpC2COEkZPtLjuba4A9L8eF.png',
   },
   {
-    name: 'Polyab',
-    logo: 'https://hebbkx1anhila5yf.public.blob.vercel-storage.com/image-UJGCG9rsYHtRkBsQlcV0041g6E35uX.png',
+    name: 'Polycab',
+    logo: '/polycab-logo.png',
   },
   {
     name: 'Larsen & Toubro',
