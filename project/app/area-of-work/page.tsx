@@ -2,6 +2,7 @@ import Link from 'next/link'
 import { Header } from '@/components/header'
 import { Footer } from '@/components/footer'
 import { SuccessPieChart } from '@/components/success-pie-chart'
+import { CurrentMonthSubtitle, ReachStatistics } from '@/components/our-reach-dynamic'
 
 export const metadata = {
   title: 'Areas of Work | Omkar Electricals',
@@ -146,7 +147,7 @@ export default function AreaOfWork() {
           <div className="mx-auto max-w-7xl">
             <p className="text-xs font-semibold uppercase tracking-[0.16em] text-slate-500">Our reach</p>
             <h2 className="mt-3 text-2xl font-semibold text-[#76aa3d] md:text-3xl">Proudly serving diverse sectors</h2>
-            <p className="mt-3 text-[18.3px] leading-6 text-slate-600">A look at the organizations we serve, as of July 2026.</p>
+            <p className="mt-3 text-[18.3px] leading-6 text-slate-600"><CurrentMonthSubtitle /></p>
             <SuccessPieChart />
           </div>
         </section>
@@ -155,19 +156,7 @@ export default function AreaOfWork() {
         <section className="bg-white px-5 py-14 md:px-10 md:py-20">
           <div className="mx-auto max-w-7xl">
             <h2 className="text-center text-2xl font-semibold text-[#76aa3d] md:text-3xl">Experience you can count on</h2>
-            <div className="mt-8 grid grid-cols-2 gap-x-6 gap-y-8 border-t border-slate-200 pt-8 text-center md:grid-cols-4">
-              {[
-                { value: '700+', label: 'Happy clients' },
-                { value: '255+', label: 'Locations' },
-                { value: '970+', label: 'Projects' },
-                { value: '45+', label: 'Professionals' },
-              ].map((stat) => (
-                <div key={stat.label}>
-                  <p className="text-3xl font-medium text-slate-900 md:text-4xl">{stat.value}</p>
-                  <p className="mt-2 text-sm text-slate-600 md:text-base">{stat.label}</p>
-                </div>
-              ))}
-            </div>
+            <ReachStatistics />
           </div>
         </section>
 
