@@ -29,20 +29,32 @@ export default function Home() {
       <main>
         <section className="bg-white text-white">
           <div className="mx-auto flex max-w-7xl flex-col justify-start gap-8 bg-white px-5 pb-12 pt-20 text-white md:gap-12 md:px-12 md:pb-[84px] md:pt-[85px]">
-            <div className="max-w-5xl">
-              <p className="mb-5 text-sm font-semibold tracking-wide text-slate-700 md:text-base">Trusted Since 2001</p>
-              <h1 className="max-w-4xl text-4xl !font-semibold leading-[1.08] tracking-tight text-slate-950 md:text-7xl">
-                Powering Your World
-              </h1>
-              <p className="mt-6 max-w-3xl text-justify text-base leading-[1.5] text-slate-700 md:text-lg">
-                Delivering reliable electrical contracting solutions across Maharashtra since 2001, serving residential, commercial, industrial, government, and infrastructure sectors. With a strong focus on safety, quality workmanship, technical expertise, and timely project execution, we power projects with dependable electrical solutions built to last.
-              </p>
-              <p className="mt-3 text-2xl font-medium text-[#76aa3d]">
-                Government License Electrical Contractors
-              </p>
-            </div>
-            <div className="flex flex-wrap gap-4">
-              <AboutFlyButton />
+            <div className="grid items-center gap-10 md:grid-cols-[1.1fr_0.9fr] md:gap-12">
+              <div className="max-w-5xl">
+                <p className="mb-5 text-sm font-semibold tracking-wide text-slate-700 md:text-base">Trusted Since 2001</p>
+                <h1 className="max-w-4xl text-4xl !font-semibold leading-[1.08] tracking-tight text-slate-950 md:text-7xl">
+                  Powering Your World
+                </h1>
+                <p className="mt-6 max-w-3xl text-justify text-base leading-[1.5] text-slate-700 md:text-lg">
+                  Delivering reliable electrical contracting solutions across Maharashtra since 2001, serving residential, commercial, industrial, government, and infrastructure sectors. With a strong focus on safety, quality workmanship, technical expertise, and timely project execution, we power projects with dependable electrical solutions built to last.
+                </p>
+                <p className="mt-3 text-2xl font-medium text-[#76aa3d]">
+                  Government License Electrical Contractors
+                </p>
+                <div className="mt-6 flex flex-wrap gap-4">
+                  <AboutFlyButton />
+                </div>
+              </div>
+              <div className="relative mx-auto aspect-[4/5] w-full max-w-md overflow-hidden rounded-xl md:mx-0 md:max-w-none">
+                <Image
+                  src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/image-EPVX3jccqHSwWfAaXVUxHQRndfdB5F.png"
+                  alt="Electrician in an orange hard hat installing a ceiling light inside a modern room."
+                  fill
+                  priority
+                  sizes="(max-width: 768px) 100vw, 42vw"
+                  className="object-cover"
+                />
+              </div>
             </div>
             <a
               className="home-scroll-cue"
