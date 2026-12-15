@@ -71,7 +71,7 @@ export function ServiceDetail({
       <section className="service-detail-hero" style={{ backgroundImage: `linear-gradient(90deg, rgb(18 19 35 / 78%), rgb(18 19 35 / 36%)), url("/contractor-working.jpeg")` }}>
         <div className="mx-auto flex min-h-[310px] max-w-7xl flex-col items-start justify-center px-5 py-14 text-white md:px-10">
           <p className="mb-3 text-sm font-semibold uppercase tracking-[0.16em] text-white/80">Omkar Electricals · Maharashtra</p>
-          <h1 className="max-w-4xl text-3xl font-semibold leading-tight md:text-5xl">{title} you can rely on</h1>
+          <h1 className="max-w-4xl text-3xl font-semibold leading-tight md:text-[40px]">{title} you can rely on</h1>
           <p className="mt-4 max-w-3xl text-base leading-7 text-white/90 md:text-lg">{intro}</p>
           <Link href="/contact" className="service-green-button mt-6">Get in touch</Link>
         </div>
