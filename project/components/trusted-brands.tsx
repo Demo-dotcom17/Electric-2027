@@ -43,6 +43,14 @@ const partnerBrands = [
     name: 'Havells',
     src: 'https://hebbkx1anhila5yf.public.blob.vercel-storage.com/image-gk5fLokzp0gW3PNXHPu0Yq9Wm9q94c.png',
   },
+  {
+    name: 'M-Seal',
+    src: 'https://hebbkx1anhila5yf.public.blob.vercel-storage.com/image-xNGX2E3LcCKjwlvzjWItf3fl9JpUJo.png',
+  },
+  {
+    name: 'Polycab',
+    src: 'https://hebbkx1anhila5yf.public.blob.vercel-storage.com/image-gCMhZ77lKIY2h4agNRFMABtKzHhuy1.png',
+  },
 ]
 
 function BrandGroup({ duplicate = false }: { duplicate?: boolean }) {
