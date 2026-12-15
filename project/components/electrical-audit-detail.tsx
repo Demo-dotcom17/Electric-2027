@@ -40,7 +40,7 @@ const reasons = [
 export function ElectricalAuditDetail() {
   return (
     <>
-      <section className="service-detail-hero" style={{ backgroundImage: 'linear-gradient(90deg, rgb(18 19 35 / 82%), rgb(18 19 35 / 40%)), url("https://hebbkx1anhila5yf.public.blob.vercel-storage.com/image-fXQfv83ae3sflDdXpIhvBQpPRKVRgF.png")' }}>
+      <section className="service-detail-hero" style={{ backgroundImage: 'linear-gradient(90deg, rgb(18 19 35 / 82%), rgb(18 19 35 / 40%)), url("/contractor-working.jpeg")' }}>
         <div className="mx-auto flex min-h-[420px] max-w-7xl flex-col items-start justify-center px-5 py-16 text-white md:min-h-[500px] md:px-10">
           <p className="mb-3 text-sm font-semibold uppercase tracking-[0.16em] text-white/80">Omkar Electricals · Maharashtra</p>
           <h1 className="max-w-4xl text-balance text-4xl font-semibold leading-tight md:text-[40px]">Electrical Audit Services</h1>
