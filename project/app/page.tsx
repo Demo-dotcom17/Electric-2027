@@ -1,3 +1,4 @@
+import Image from 'next/image'
 import Link from 'next/link'
 import { AboutFlyButton } from '@/components/about-fly-button'
 import { Header } from '@/components/header'
@@ -73,7 +74,14 @@ export default function Home() {
           <div className="mx-auto grid max-w-7xl grid-cols-1 gap-6 md:grid-cols-3">
             {services.map((service) => (
               <article key={service.title} className="overflow-hidden rounded-xl bg-white shadow-sm">
-                <img src={service.image} alt="" className="aspect-[1.28] w-full object-cover" />
+                <Image
+                  src={service.image}
+                  alt=""
+                  width={640}
+                  height={500}
+                  sizes="(max-width: 768px) 100vw, 33vw"
+                  className="aspect-[1.28] w-full object-cover"
+                />
                 <div className="p-6">
                   <h3 className={`text-xl !font-medium leading-7 text-slate-950 ${service.title === 'Inspection & Compliance' ? 'text-left' : ''}`}>{service.title}</h3>
                   <p className={`mt-4 text-[15px] leading-[1.5] text-slate-600 md:text-base ${service.title === 'Inspection & Compliance' ? 'text-left' : ''}`}>{service.description}</p>
@@ -115,9 +123,12 @@ export default function Home() {
         <section className="bg-[#f7f7f7] px-5 py-12 md:px-10 md:py-16" aria-labelledby="we-care-heading">
           <div className="mx-auto max-w-7xl">
             <h2 id="we-care-heading" className="sr-only">We care</h2>
-            <img
+            <Image
               src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/image-dRXoxaNXMH0c17I3pj08efmAVl84zX.png"
               alt="Electrical work collage forming the words We Care, featuring technicians, electrical panels, a transformer, and data cabling."
+              width={1600}
+              height={900}
+              sizes="(max-width: 768px) 100vw, 80rem"
               className="h-auto w-full rounded-md object-contain"
             />
             <p className="mx-auto mt-8 max-w-7xl text-justify text-base leading-[1.5] text-[lab(35.5623_-1.74978_-15.4316)] [text-align-last:center] md:mt-10">
