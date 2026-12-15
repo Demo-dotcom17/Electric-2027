@@ -29,10 +29,10 @@ export default function Home() {
       <main>
         <section className="bg-white text-white">
           <div className="mx-auto flex max-w-7xl flex-col justify-start gap-8 bg-white px-5 pb-12 pt-20 text-white md:gap-12 md:px-12 md:pb-[84px] md:pt-[85px]">
-            <div className="grid items-center gap-10 md:grid-cols-[1.1fr_0.9fr] md:gap-12">
+            <div className="grid items-center gap-10 lg:grid-cols-[1.3fr_0.7fr] lg:gap-8">
               <div className="max-w-5xl">
                 <p className="mb-5 text-sm font-semibold tracking-wide text-slate-700 md:text-base">Trusted Since 2001</p>
-                <h1 className="max-w-4xl text-4xl !font-semibold leading-[1.08] tracking-tight text-slate-950 md:text-7xl">
+                <h1 className="max-w-4xl whitespace-nowrap text-[clamp(1.625rem,8.4vw,2.25rem)] !font-semibold leading-[1.08] tracking-tight text-slate-950 lg:text-[clamp(3rem,4.7vw,4.5rem)]">
                   Powering Your World
                 </h1>
                 <p className="mt-6 max-w-3xl text-justify text-base leading-[1.5] text-slate-700 md:text-lg">
