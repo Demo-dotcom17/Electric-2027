@@ -70,15 +70,11 @@ function BrandGroup({ duplicate = false }: { duplicate?: boolean }) {
 export function TrustedBrands() {
   const [motionReady, setMotionReady] = useState(false)
   const [prefersReducedMotion, setPrefersReducedMotion] = useState(false)
-  const [hasMotionOverride, setHasMotionOverride] = useState(false)
-  const [isPaused, setIsPaused] = useState(false)
 
   useEffect(() => {
     const preference = window.matchMedia('(prefers-reduced-motion: reduce)')
     const updatePreference = () => {
       setPrefersReducedMotion(preference.matches)
-      setIsPaused(preference.matches)
-      setHasMotionOverride(false)
       setMotionReady(true)
     }
 
@@ -88,7 +84,7 @@ export function TrustedBrands() {
     return () => preference.removeEventListener('change', updatePreference)
   }, [])
 
-  const motionEnabled = motionReady && (!prefersReducedMotion || hasMotionOverride)
+  const motionEnabled = motionReady && !prefersReducedMotion
 
   return (
     <section
@@ -111,30 +107,10 @@ export function TrustedBrands() {
           aria-label="Electrical brand partners"
           tabIndex={0}
         >
-          <div
-            className="trusted-partners__track"
-            style={{ animationPlayState: isPaused ? 'paused' : 'running' }}
-          >
+          <div className="trusted-partners__track">
             <BrandGroup />
             <BrandGroup duplicate />
           </div>
-        </div>
-
-        <div className="trusted-partners__controls">
-          <button
-            type="button"
-            className="trusted-partners__motion-control"
-            aria-label={isPaused ? 'Resume logo movement' : 'Pause logo movement'}
-            aria-pressed={isPaused}
-            onClick={() => {
-              if (prefersReducedMotion && isPaused) {
-                setHasMotionOverride(true)
-              }
-              setIsPaused((paused) => !paused)
-            }}
-          >
-            {isPaused ? 'Resume motion' : 'Pause motion'}
-          </button>
         </div>
       </div>
     </section>
