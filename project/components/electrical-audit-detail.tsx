@@ -45,7 +45,7 @@ export function ElectricalAuditDetail() {
           <p className="mb-3 text-sm font-semibold uppercase tracking-[0.16em] text-white/80">Omkar Electricals · Maharashtra</p>
           <h1 className="max-w-4xl text-balance text-4xl font-semibold leading-tight md:text-[40px]">Electrical Audit Services</h1>
           <p className="mt-4 max-w-3xl text-lg font-medium leading-7 text-white/95">Ensuring Electrical Safety, Efficiency &amp; Reliability</p>
-          <p className="mt-4 max-w-3xl text-left text-base leading-[1.5] text-white/90 md:text-lg">We provide comprehensive electrical audit services to assess the safety, performance, and efficiency of electrical installations. Our audits help identify potential electrical hazards, detect system inefficiencies, and recommend corrective measures to improve operational reliability, reduce energy losses, and ensure compliance with applicable electrical standards.</p>
+          <p className="mt-4 max-w-3xl text-left text-base leading-[1.5] text-white/90 md:text-lg">We provide comprehensive electrical audits to assess the safety, performance, and efficiency of electrical installations. Our inspections identify potential hazards and energy inefficiencies, helping improve reliability, reduce energy losses, and ensure electrical safety.</p>
           <Link href="/contact" className="service-green-button mt-7 !text-base !font-medium">Get an Electrical Audit</Link>
         </div>
       </section>
@@ -61,16 +61,16 @@ export function ElectricalAuditDetail() {
           />
         </div>
         <div className="self-center">
-          <p className="text-sm font-semibold uppercase tracking-[0.14em] text-[#638b31]">electrical audits</p>
-          <h2 className="mt-3 max-w-xl text-balance text-3xl font-semibold leading-tight text-slate-900 md:text-4xl">Comprehensive Electrical Inspection &amp; Assessment</h2>
-          <p className="mt-6 text-left text-base leading-[1.5] text-slate-600">Our electrical audit services involve a systematic inspection and evaluation of electrical systems, equipment, and installations. We examine critical electrical components to identify safety risks, operational issues, and opportunities for improved energy efficiency. From commercial buildings to industrial facilities, we help ensure electrical systems operate safely, efficiently, and reliably.</p>
+          <p className="text-sm font-semibold uppercase tracking-[0.14em] text-[#76aa3d]">electrical audits</p>
+          <h2 className="mt-3 max-w-xl text-balance text-xl font-semibold leading-tight text-slate-900">Comprehensive Electrical Inspection &amp; Assessment</h2>
+          <p className="mt-6 text-left text-base leading-[1.5] text-slate-600">Our electrical audit services involve a comprehensive and systematic inspection of electrical systems, equipment, and installations to evaluate their safety, performance, and efficiency. We identify potential electrical hazards, operational issues, and energy inefficiencies, providing practical recommendations and corrective measures to reduce energy losses, improve operational reliability, and ensure compliance with applicable electrical standards across commercial and industrial facilities.</p>
         </div>
       </section>
 
       <section className="bg-slate-50 px-5 py-14 md:px-10 md:py-20" aria-labelledby="audit-scope-title">
         <div className="mx-auto max-w-7xl">
           <p className="text-sm font-semibold uppercase tracking-[0.14em] text-[#638b31]">Our process</p>
-          <h2 id="audit-scope-title" className="mt-3 text-balance text-3xl font-semibold leading-tight text-slate-900 md:text-4xl">What Our Electrical Audit Covers</h2>
+          <h2 id="audit-scope-title" className="mt-3 text-balance text-xl font-semibold leading-tight text-slate-900">What Our Electrical Audit Covers</h2>
           <div className="mt-10 grid gap-x-12 gap-y-0 md:grid-cols-2">
             {auditScope.map((item, index) => (
               <article key={item.title} className="flex gap-5 border-t border-slate-300 py-6">
@@ -88,7 +88,7 @@ export function ElectricalAuditDetail() {
       <section className="mx-auto grid max-w-7xl gap-8 px-5 py-14 md:grid-cols-[0.85fr_1.15fr] md:gap-12 md:px-10 md:py-20">
         <div>
           <p className="text-sm font-semibold uppercase tracking-[0.14em] text-[#638b31]">Why Omkar Electricals</p>
-          <h2 className="mt-3 max-w-sm text-balance text-3xl font-semibold leading-tight text-slate-900 md:text-[30px]">Why Choose Our Electrical Audit Services?</h2>
+          <h2 className="mt-3 max-w-sm text-balance text-xl font-semibold leading-tight text-slate-900">Why Choose Our Electrical Audit Services?</h2>
         </div>
         <ul className="grid gap-4 sm:grid-cols-2">
           {reasons.map((reason) => (
@@ -99,7 +99,7 @@ export function ElectricalAuditDetail() {
 
       <section className="bg-[#f5f7f2] px-5 py-14 md:px-10 md:py-20">
         <div className="mx-auto grid max-w-7xl gap-6 md:grid-cols-[0.85fr_1.15fr] md:gap-12">
-          <h2 className="text-balance text-3xl font-semibold leading-tight text-slate-900 md:text-[30px]">Safer Systems. Smarter Energy. Better Performance.</h2>
+          <h2 className="text-balance text-xl font-semibold leading-tight text-slate-900">Safer Systems. Smarter Energy. Better Performance.</h2>
           <p className="self-center text-base leading-[1.5] text-slate-600">We are committed to helping businesses and property owners maintain safe, efficient, and dependable electrical infrastructure. Through detailed inspections and practical recommendations, we help minimize electrical risks, improve system performance, and support long-term operational reliability.</p>
         </div>
       </section>
@@ -108,7 +108,7 @@ export function ElectricalAuditDetail() {
         <div className="mx-auto flex max-w-7xl flex-col gap-6 md:flex-row md:items-center md:justify-between">
           <div>
             <h2 className="text-balance text-2xl font-semibold md:text-4xl">Need a Professional Electrical Audit?</h2>
-            <p className="mt-3 max-w-3xl text-base leading-7 text-white/85">Ensure your electrical installations are safe, efficient, and operating reliably. Get in touch with our team to discuss your electrical audit requirements.</p>
+            <p className="mt-3 max-w-3xl text-base leading-[1.5] text-white/85">Ensure your electrical installations are safe, efficient, and operating reliably. Get in touch with our team to discuss your electrical audit requirements.</p>
           </div>
           <Link href="/contact" className="service-green-button w-fit !text-base !font-medium">Contact Us</Link>
         </div>

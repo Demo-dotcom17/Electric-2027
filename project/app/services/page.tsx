@@ -27,7 +27,7 @@ export default function Services() {
 
         <section className="mx-auto max-w-7xl px-5 py-14 md:px-10 md:py-20">
           <div className="grid gap-8 md:grid-cols-[0.8fr_1.2fr] md:gap-12">
-            <h2 className="max-w-sm text-xl font-semibold leading-7 text-[#76aa3d]">Electrical expertise from first call to completion</h2>
+            <h2 className="max-w-sm text-xl font-semibold leading-[1.5] text-[#76aa3d]">Electrical expertise from first call to completion</h2>
             <p className="text-justify text-[15px] leading-6 text-slate-600 md:text-base">Choose from our core electrical services below. Each project is supported by the qualified contractors, careful planning and a strong commitment to safe, dependable workmanship.</p>
           </div>
           <div className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
