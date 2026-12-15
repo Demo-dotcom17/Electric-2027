@@ -144,7 +144,7 @@ export default function About() {
             <h2 className="section-title-green text-3xl !font-medium">Work with our team</h2>
             <div>
               <p className="max-w-3xl text-sm leading-[1.5] text-slate-200 md:text-base">We coordinate electrical services for homes and businesses across Maharashtra. Tell us about your project and we will help you plan the next step.</p>
-              <Link href="/contact" className="corporate-button corporate-button-green mt-6 inline-flex !font-medium !text-base">Get in touch</Link>
+              <Link href="/contact" className="corporate-button corporate-button-green about-contact-button mt-6 inline-flex !font-medium !text-base">Get in touch</Link>
             </div>
           </div>
         </section>
