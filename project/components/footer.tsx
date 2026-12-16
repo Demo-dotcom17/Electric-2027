@@ -1,6 +1,7 @@
 import Image from 'next/image'
 import Link from 'next/link'
 import { servicesData } from '@/lib/services-data'
+import { BackToTop } from '@/components/back-to-top'
 
 export function Footer() {
   return (
@@ -56,9 +57,15 @@ export function Footer() {
         </div>
       </div>
 
+      <div className="mx-auto flex max-w-7xl justify-end px-5 pb-5 md:px-8">
+        <BackToTop />
+      </div>
+
       <div className="mx-auto flex max-w-7xl flex-col gap-4 border-t border-white/10 px-5 py-6 text-xs text-slate-400 sm:flex-row sm:items-center sm:justify-between md:px-8">
         <span className="text-[13px]">© Omkar Electricals {new Date().getFullYear()} · All Rights Reserved</span>
-        <a href="tel:+919607767057" className="footer-bottom-link">Website Developed by <span className="underline">Viren Panchal</span></a>
+        <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:gap-6">
+          <a href="tel:+919607767057" className="footer-bottom-link">Website Developed by <span className="underline">Viren Panchal</span></a>
+        </div>
       </div>
     </footer>
   )
