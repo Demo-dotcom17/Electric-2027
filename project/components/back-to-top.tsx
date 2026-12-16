@@ -9,7 +9,7 @@ export function BackToTop() {
   }
 
   return (
-    <button type="button" className="inline-flex w-fit min-h-10 flex-row items-center justify-center gap-2 rounded-full border border-white/20 bg-transparent px-3 py-2 text-sm font-medium text-[var(--corporate-green)] transition-colors hover:border-white/45 hover:text-white focus-visible:outline-2 focus-visible:outline-offset-3 focus-visible:outline-[var(--corporate-green)]" onClick={scrollToTop}>
+    <button type="button" className="inline-flex w-fit min-h-10 flex-row items-center justify-center gap-2 rounded-full bg-transparent px-3 py-2 text-sm font-medium text-white transition-colors hover:text-[var(--corporate-green)] focus-visible:outline-2 focus-visible:outline-offset-3 focus-visible:outline-[var(--corporate-green)]" onClick={scrollToTop}>
       <span>Back to Top</span>
       <ArrowUp aria-hidden="true" size={16} strokeWidth={2} />
     </button>
